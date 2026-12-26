@@ -2,58 +2,86 @@
 
 ## Project Overview
 
-This project focuses on analyzing high-volume sales transaction data across multiple business units to understand revenue trends, profitability, regional performance and product category performance.
+This project is based on my professional experience in sales analytics, business reporting, and data visualization.
 
-SQL, Power BI, Python and Power Query are used to develop an analytical reporting solution.
+The objective was to analyze sales-related data, monitor revenue performance, identify business trends, and develop interactive dashboards to support data-driven business decisions.
+
+The project focused on transforming raw business data into meaningful insights through SQL analysis, data preparation, KPI development, and Power BI reporting.
 
 ## Business Objectives
 
-- Analyze sales and revenue performance.
-- Monitor profitability margins.
-- Compare regional sales performance.
-- Identify high-performing product categories.
-- Analyze historical sales trends.
-- Improve monthly executive reporting.
+- Analyze overall sales performance.
+- Monitor revenue trends and business growth.
+- Identify high-performing products and categories.
+- Evaluate regional sales performance.
+- Track monthly and yearly business performance.
+- Develop interactive sales performance dashboards.
+- Support business stakeholders with accurate and timely reporting.
 
-## Technologies Used
+## Tools & Technologies
 
-- SQL
-- MySQL
-- Power BI
+- SQL / MySQL
+- Microsoft Power BI
 - DAX
 - Power Query
+- Microsoft Excel
 - Python
 - Pandas
-- Excel
+- NumPy
 
-## Key Analysis Areas
+## Key Responsibilities & Contributions
 
-1. Revenue Trend Analysis
-2. Profitability Analysis
-3. Regional Sales Performance
-4. Product Category Analysis
-5. Business KPI Monitoring
-6. Historical Sales Analysis
-7. Executive Reporting
+- Analyzed sales-related business data.
+- Performed data extraction and transformation using SQL.
+- Prepared and validated datasets for reporting.
+- Developed business performance reports.
+- Created interactive dashboards using Power BI.
+- Designed KPI calculations using DAX.
+- Analyzed sales trends and performance indicators.
+- Supported business reporting and stakeholder requirements.
+- Delivered meaningful insights to support business decisions.
 
-## Project Workflow
+## Key Analytical Areas
 
-1. Data ingestion and extraction using SQL.
-2. Data transformation using SQL and Power Query.
-3. Data validation and cleaning.
-4. Query optimization using indexing and window functions.
-5. DAX measures for business KPIs.
-6. Interactive Power BI dashboard development.
-7. Business insights and reporting.
+- Sales Performance Analysis
+- Revenue Trend Analysis
+- Product Performance Analysis
+- Category-wise Sales Analysis
+- Regional Sales Performance
+- Monthly and Yearly Reporting
+- KPI Monitoring
+- Business Performance Reporting
 
-## Dashboard Preview
+## Key Business Metrics
 
-Add Power BI dashboard screenshots here.
+Depending on reporting requirements, the analysis covered metrics such as:
+
+- Total Sales
+- Total Orders
+- Quantity Sold
+- Average Order Value
+- Monthly Sales Performance
+- Revenue Growth
+- Product Performance
+- Category-wise Sales
 
 ## Skills Demonstrated
 
-SQL | MySQL | Power BI | DAX | Power Query | Python | Excel | ETL | Data Visualization | Revenue Analysis | Business Intelligence
+SQL | MySQL | Power BI | DAX | Power Query | Excel | Python | Pandas | NumPy | Data Cleaning | Data Analysis | Data Visualization | Business Intelligence
 
-## Conclusion
+## Key Learning Outcomes
 
-This project demonstrates the use of data analytics and business intelligence techniques to monitor sales performance, identify revenue trends and support business decisions.
+- Developed practical experience in sales data analysis.
+- Improved understanding of revenue and performance metrics.
+- Strengthened SQL querying and analytical skills.
+- Gained experience in developing interactive Power BI dashboards.
+- Improved KPI development and business reporting capabilities.
+- Learned to communicate analytical findings to business stakeholders.
+
+## Professional Experience Disclaimer
+
+This project description represents work undertaken as part of my professional experience.
+
+Due to company confidentiality and data protection requirements, original datasets, source code, internal dashboards, screenshots, and proprietary business information are not publicly shared.
+
+This repository is intended to document professional project experience, analytical responsibilities, tools, and technical skills applied during the project.
