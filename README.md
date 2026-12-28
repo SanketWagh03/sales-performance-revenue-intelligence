@@ -8,7 +8,7 @@ The objective was to analyze sales-related data, monitor revenue performance, id
 
 The project focused on transforming raw business data into meaningful insights through SQL analysis, data preparation, KPI development, and Power BI reporting.
 
-## Business Objectives
+## Business Objectives 
 
 - Analyze overall sales performance.
 - Monitor revenue trends and business growth.
